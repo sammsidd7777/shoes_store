@@ -1,0 +1,261 @@
+/* Main Container */
+.product-detail-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+align-items: center;  
+}
+
+/* Product Section */
+.product-detail-container {
+  display: grid;
+  grid-template-columns: 80px 1fr 1fr;
+  gap: 2rem;
+  width: 80vw;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2vw 0vw;
+  padding: 1vw;
+  height: fit-content;
+
+}
+
+/* Left Thumbnails */
+.product-thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 10vw;
+  justify-content: center;
+  height: 100%;
+align-items: center;}
+
+.product-thumbnails img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.product-thumbnails img:hover {
+  border: 2px solid #000;
+}
+
+/* Main Image */
+.product-main-img{
+    width: 35vw;
+    display: grid;
+    place-content: center;
+    padding: 1vw;
+}
+.product-main-img img {
+  border-radius: 10px;
+  height: 70vh;
+  padding: 10px;
+  border-radius: 15px;
+
+}
+
+/* Right Info Section */
+.product-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 30vw;
+}
+
+.product-detail-info h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.product-detail-info .product-category {
+  color: #666;
+  font-size: 1rem;
+}
+
+.product-detail-info .price {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.product-detail-info small {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Sizes */
+.size-options {
+  margin-top: 1rem;
+}
+
+.size-options p {
+  font-weight: 500;
+  margin-bottom: 0.8rem;
+}
+
+.sizes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 0.6rem;
+}
+
+.size-btn {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.size-btn:hover {
+  border: 1px solid #000;
+}
+
+.size-btn:disabled {
+  background: #f2f2f2;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Buttons */
+.button-Addcart {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-Addcart:hover {
+  background: #333;
+}
+
+.favourite-btn {
+  margin-top: 0.8rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.favourite-btn:hover {
+  border-color: #000;
+}
+
+/* Description */
+.description {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.description ul {
+  margin-top: 0.8rem;
+  padding-left: 1.2rem;
+}
+
+.description li {
+  margin-bottom: 0.5rem;
+}
+
+
+.section-box {
+  margin: 40px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.section-box h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.carousel-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none; /* Hide scrollbar */
+}
+
+.card-section {
+display: flex;
+flex-direction: column;
+  background: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 28vw;
+}
+
+.card-section img {
+  height: 30vw;
+  width: 28vw;
+  display: block;
+}
+
+.card-section h3 {
+  font-size: 1.2vw;
+  /* margin: 8px 0 4px; */
+  /* padding: 0 10px; */
+}
+
+.price-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1vw;
+    padding: 1vw 0.2vw;
+
+  font-weight: bold;
+}
+.price-icon p{
+    color: gray;
+    font-weight: 400;
+    width: 20vw;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.carousel-btn.left {
+  left: 10px;
+}
+
+.carousel-btn.right {
+  right: 10px;
+}
+
+/* Similar Products */

@@ -1,0 +1,190 @@
+/* Header.css */
+.header {
+  width: 100%;
+ 
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(11px);
+  -webkit-backdrop-filter: blur(11px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 30px 15px rgba(255, 255, 255, 1.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+}
+
+.glass-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8),
+    transparent,
+    rgba(255, 255, 255, 0.3)
+  );
+}
+/* Top Banner */
+.top-banner {
+  background: black;
+  color: white;
+  font-size: 0.85rem;
+  padding: 0.4rem 0;
+  text-align: center;
+}
+
+.top-banner-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chevron-icon {
+  cursor: pointer;
+}
+
+/* Main Navigation */
+.main-nav {
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.main-nav-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0.8rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo img {
+  height: 40px;
+  cursor: pointer;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  font-weight: 600;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: red;
+}
+
+.nav-links .highlight {
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links .sale {
+  color: red;
+}
+
+/* Right Side */
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Utility Links */
+.utility-links {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+}
+
+.utility-links a {
+  text-decoration: none;
+  color: gray;
+  transition: color 0.3s ease;
+}
+
+.utility-links a:hover {
+  color: black;
+}
+
+/* Search Box */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  padding: 0.4rem 2rem 0.4rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  font-size: 0.9rem;
+}
+
+.search-icon {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.icon {
+  cursor: pointer;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.icon:hover {
+  color: red;
+}
+
+/* Cart Badge */
+.cart {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
